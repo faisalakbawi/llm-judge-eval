@@ -1,0 +1,122 @@
+{
+ "strict": {
+  "n": 220,
+  "unparseable": 0,
+  "agreement": 0.995,
+  "kappa": 0.987,
+  "judge_says_correct": 51,
+  "harness_says_correct": 52,
+  "confusion": {
+   "tp": 51,
+   "fp": 0,
+   "fn": 1,
+   "tn": 168
+  },
+  "precision": 1.0,
+  "recall": 0.981,
+  "agreement_by_category": {
+   "calc": "50/50",
+   "convert": "39/40",
+   "date": "30/30",
+   "multi": "60/60",
+   "search": "40/40"
+  },
+  "agreement_by_policy": {
+   "cfewshot": "43/44",
+   "constrained": "44/44",
+   "fewshot": "44/44",
+   "rule": "44/44",
+   "zeroshot": "44/44"
+  }
+ },
+ "llm": {
+  "n": 220,
+  "unparseable": 0,
+  "agreement": 0.809,
+  "kappa": 0.28,
+  "judge_says_correct": 12,
+  "harness_says_correct": 52,
+  "confusion": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 41,
+   "tn": 167
+  },
+  "precision": 0.917,
+  "recall": 0.212,
+  "agreement_by_category": {
+   "calc": "38/50",
+   "convert": "20/40",
+   "date": "24/30",
+   "multi": "58/60",
+   "search": "38/40"
+  },
+  "agreement_by_policy": {
+   "cfewshot": "35/44",
+   "constrained": "44/44",
+   "fewshot": "27/44",
+   "rule": "29/44",
+   "zeroshot": "43/44"
+  }
+ },
+ "llmfs": {
+  "n": 220,
+  "unparseable": 0,
+  "agreement": 0.9,
+  "kappa": 0.676,
+  "judge_says_correct": 30,
+  "harness_says_correct": 52,
+  "confusion": {
+   "tp": 30,
+   "fp": 0,
+   "fn": 22,
+   "tn": 168
+  },
+  "precision": 1.0,
+  "recall": 0.577,
+  "agreement_by_category": {
+   "calc": "46/50",
+   "convert": "25/40",
+   "date": "30/30",
+   "multi": "59/60",
+   "search": "38/40"
+  },
+  "agreement_by_policy": {
+   "cfewshot": "38/44",
+   "constrained": "44/44",
+   "fewshot": "35/44",
+   "rule": "39/44",
+   "zeroshot": "42/44"
+  }
+ },
+ "logit": {
+  "n": 220,
+  "unparseable": 0,
+  "agreement": 0.768,
+  "kappa": 0.029,
+  "judge_says_correct": 1,
+  "harness_says_correct": 52,
+  "confusion": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 51,
+   "tn": 168
+  },
+  "precision": 1.0,
+  "recall": 0.019,
+  "agreement_by_category": {
+   "calc": "36/50",
+   "convert": "16/40",
+   "date": "20/30",
+   "multi": "59/60",
+   "search": "38/40"
+  },
+  "agreement_by_policy": {
+   "cfewshot": "33/44",
+   "constrained": "44/44",
+   "fewshot": "26/44",
+   "rule": "23/44",
+   "zeroshot": "43/44"
+  }
+ }
+}
